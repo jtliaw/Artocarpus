@@ -15,7 +15,7 @@ BOLD='\033[1m'
 
 # 配置
 APP_NAME="Artocarpus"
-APP_VERSION="7.1"
+APP_VERSION="8.0"
 GITHUB_REPO="jtliaw/Artocarpus"
 SCRCPY_REPO="Genymobile/scrcpy"
 
@@ -26,7 +26,7 @@ SCRCPY_REPO="Genymobile/scrcpy"
 #   3. scrcpy 官方最新版（最后的备用；新版可能改了指令，所以不是首选）
 # 注意：如果你重新上传了发布页里的 scrcpy.zip，要把下面的校验码一起更新
 #       （sha256sum scrcpy.zip 可以得到新的校验码）
-SCRCPY_BUNDLE_TAG="v7.1"
+SCRCPY_BUNDLE_TAG="v8.0"
 SCRCPY_BUNDLE_URL="https://github.com/$GITHUB_REPO/releases/download/$SCRCPY_BUNDLE_TAG/scrcpy.zip"
 SCRCPY_BUNDLE_SHA256="84579e9b312b2518793a378d56eeebab59f9ce96412cc73b2f1330735be71a02"
 SCRCPY_LOCAL="${SCRCPY_LOCAL:-}"
